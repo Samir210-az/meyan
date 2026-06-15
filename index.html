@@ -45,6 +45,15 @@
         .debts-table-wrapper { overflow-x: auto; -webkit-overflow-scrolling: touch; }
         .debts-table-wrapper table { min-width: 600px; }
     </style>
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#7a5c00">
+    <script>
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', function() {
+          navigator.serviceWorker.register('/meyan/service-worker.js');
+        });
+      }
+    </script>
 </head>
 <body>
 
