@@ -1,0 +1,22 @@
+{
+  "name": "Meyan",
+  "short_name": "MY",
+  "description": "Meyan tətbiqi",
+  "start_url": "/meyan/",
+  "display": "standalone",
+  "background_color": "#7a5c00",
+  "theme_color": "#7a5c00",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "https://samir210-az.github.io/meyan/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://samir210-az.github.io/meyan/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
